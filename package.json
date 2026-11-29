@@ -1,0 +1,9 @@
+{
+  "name": "find-before-build",
+  "version": "1.0.0",
+  "description": "Find existing software before building it, including small, low-star and unindexed GitHub projects that web search never surfaces.",
+  "keywords": ["pi-package", "skill", "discovery", "prior-art"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/panbergco/find-before-build.git" },
+  "pi": { "skills": ["./skills"] }
+}

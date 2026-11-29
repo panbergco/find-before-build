@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "find-before-build",
+  "description": "Find existing software before building it, including small, low-star and unindexed GitHub projects that web search never surfaces.",
+  "owner": { "name": "panbergco", "url": "https://github.com/panbergco" },
+  "plugins": [
+    {
+      "name": "find-before-build",
+      "description": "Find existing software before building it, including small, low-star and unindexed GitHub projects that web search never surfaces.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

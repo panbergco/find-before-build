@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "find-before-build",
+  "version": "1.0.0",
+  "description": "Find existing software before building it, including small, low-star and unindexed GitHub projects that web search never surfaces.",
+  "author": { "name": "panbergco", "url": "https://github.com/panbergco" },
+  "homepage": "https://github.com/panbergco/find-before-build",
+  "repository": "https://github.com/panbergco/find-before-build",
+  "license": "MIT",
+  "keywords": ["discovery", "prior-art", "build-vs-buy", "github-search", "research", "reuse"]
+}

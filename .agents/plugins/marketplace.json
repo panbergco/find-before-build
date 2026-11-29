@@ -1,0 +1,12 @@
+{
+  "name": "find-before-build",
+  "interface": { "displayName": "find-before-build" },
+  "plugins": [
+    {
+      "name": "find-before-build",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}
